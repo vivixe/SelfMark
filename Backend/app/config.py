@@ -26,5 +26,8 @@ class Settings(BaseSettings):
     # 批量任务默认并发数
     default_worker_concurrency: int = 2
 
+    # 单次请求最多上传文件数
+    max_upload_files: int = 500
+
 
 settings = Settings()
