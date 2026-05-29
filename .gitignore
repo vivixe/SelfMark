@@ -1,0 +1,14 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / 编辑器
+.idea/
+.vscode/
+.cursor/
+*.swp
+*~
+
+# 日志
+*.log
